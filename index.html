@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Weather Dashboard</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Main Container -->
+    <div class="dashboard">
+
+        <!-- Header -->
+        <header>
+            <div class="logo">
+                <i class="fa-solid fa-cloud-sun"></i>
+                <h1>Weather<span>Smart</span></h1>
+            </div>
+
+            <button id="themeToggle">
+                <i class="fa-solid fa-moon"></i>
+            </button>
+        </header>
+
+
+        <!-- Search Section -->
+        <section class="search-section">
+
+            <div class="search-box">
+                <input
+                    type="text"
+                    id="cityInput"
+                    placeholder="Search city..."
+                >
+
+                <button id="searchBtn">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </div>
+
+            <button id="locationBtn" class="location-btn">
+                <i class="fa-solid fa-location-crosshairs"></i>
+                Use My Location
+            </button>
+
+        </section>
+
+
+        <!-- Error Message -->
+        <p id="errorMessage"></p>
+
+
+        <!-- Weather Dashboard -->
+        <main id="weatherContent">
+
+            <!-- Current Weather -->
+            <section class="current-weather">
+
+                <div class="weather-main">
+
+                    <div>
+                        <h2 id="cityName">London</h2>
+                        <p id="date">Tuesday, August 19</p>
+
+                        <div class="temperature">
+                            <h1 id="temperature">24°C</h1>
+                            <p id="weatherDescription">Clear Sky</p>
+                        </div>
+                    </div>
+
+                    <img
+                        id="weatherIcon"
+                        src="https://openweathermap.org/img/wn/01d@4x.png"
+                        alt="Weather Icon"
+                    >
+
+                </div>
+
+                <div class="weather-details">
+
+                    <div class="detail-card">
+                        <i class="fa-solid fa-temperature-half"></i>
+                        <div>
+                            <p>Feels Like</p>
+                            <h3 id="feelsLike">22°C</h3>
+                        </div>
+                    </div>
+
+                    <div class="detail-card">
+                        <i class="fa-solid fa-droplet"></i>
+                        <div>
+                            <p>Humidity</p>
+                            <h3 id="humidity">65%</h3>
+                        </div>
+                    </div>
+
+                    <div class="detail-card">
+                        <i class="fa-solid fa-wind"></i>
+                        <div>
+                            <p>Wind Speed</p>
+                            <h3 id="windSpeed">12 km/h</h3>
+                        </div>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- Sunrise and Sunset -->
+            <section class="sun-section">
+
+                <div class="sun-card">
+                    <i class="fa-solid fa-sun"></i>
+
+                    <div>
+                        <p>Sunrise</p>
+                        <h3 id="sunrise">06:15 AM</h3>
+                    </div>
+                </div>
+
+                <div class="sun-card">
+                    <i class="fa-solid fa-moon"></i>
+
+                    <div>
+                        <p>Sunset</p>
+                        <h3 id="sunset">07:45 PM</h3>
+                    </div>
+                </div>
+
+            </section>
+
+
+            <!-- 5 Day Forecast -->
+            <section class="forecast-section">
+
+                <div class="section-title">
+                    <h2>5-Day Forecast</h2>
+                </div>
+
+                <div id="forecastContainer" class="forecast-container">
+
+                    <!-- Forecast cards will come from JavaScript -->
+
+                </div>
+
+            </section>
+
+
+            <!-- Recent Searches -->
+            <section class="recent-section">
+
+                <h2>Recent Searches</h2>
+
+                <div
+                    id="recentSearches"
+                    class="recent-searches"
+                >
+                </div>
+
+            </section>
+
+        </main>
+
+    </div>
+
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
